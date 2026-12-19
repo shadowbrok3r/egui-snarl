@@ -11,9 +11,9 @@ documentation = "https://docs.rs/egui-snarl"
 repository = "https://github.com/zakarumych/egui-snarl"
 
 [workspace.dependencies]
-egui = { version = "0.37" }
-eframe = { version = "0.37" }
-egui_extras = { version = "0.37" }
+egui = { version = "0.38" }
+eframe = { version = "0.38" }
+egui_extras = { version = "0.38" }
 syn = { version = "2" }
 serde = { version = "1" }
 serde_json = { version = "1" }
@@ -24,7 +24,7 @@ wasm-bindgen-futures = "0.4"
 web-sys = "0.3.103"
 
 [patch.crates-io]
-egui-scale = { git = "https://github.com/shadowbrok3r/egui-scale", branch = "egui-037" }
+egui-scale = { git = "https://github.com/shadowbrok3r/egui-scale", branch = "egui-038" }
 
 [package]
 name = "egui-snarl"
